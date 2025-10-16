@@ -1,0 +1,5 @@
+openai
+python-dotenv
+langgraph
+langchain-core
+typing-extensions
